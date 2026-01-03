@@ -1,0 +1,38 @@
+{
+    "symptomes": {
+        "mal de tête": {
+            "relations": ["stress", "déshydratation", "fatigue", "manque de sommeil"],
+            "gravite": "modérée"
+        },
+        "fièvre": {
+            "relations": ["infection", "virus"],
+            "gravite": "élevée"
+        },
+        "toux": {
+            "relations": ["infection", "allergie", "irritation"],
+            "gravite": "modérée"
+        },
+        "fatigue": {
+            "relations": ["manque de sommeil", "stress", "surmenage", "infection"],
+            "gravite": "modérée"
+        },
+        "douleur abdominale": {
+            "relations": ["indigestion", "stress", "infection"],
+            "gravite": "élevée"
+        }
+    },
+    "contexte": {
+        "stress": {
+            "description": "Une situation de stress mental ou émotionnel."
+        },
+        "déshydratation": {
+            "description": "Un manque d'apport en eau."
+        },
+        "manque de sommeil": {
+            "description": "Un sommeil insuffisant ou de mauvaise qualité."
+        },
+        "infection": {
+            "description": "La présence d'un agent pathogène comme un virus ou une bactérie."
+        }
+    }
+}
